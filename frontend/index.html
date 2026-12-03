@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Ahaar Chef | Pure Vegetarian Kitchen</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="css/style.css" rel="stylesheet"/></head>
+<body data-page="index">
+<div class="bar inline-index-1" id="bar">
+<button aria-expanded="false" aria-label="Open menu" class="burger" id="bg"><i></i><i></i><i></i></button>
+<div class="r up"><a href="#res">Reservations</a><a aria-label="Instagram" href="#"></a><button aria-label="Open your order" class="cartbtn" id="cb">Cart <span id="cc2">0</span></button></div>
+</div>
+<div aria-hidden="true" class="badge"><b>★</b>AWARD<br/>2025</div>
+<div aria-label="Menu" class="ov" id="ov" role="dialog">
+<button aria-label="Close menu" class="x" id="xx"><svg fill="none" height="22" stroke="currentColor" stroke-width="1" viewbox="0 0 24 24" width="22"><path d="M2 2l20 20M22 2L2 22"></path></svg></button>
+<a href="#about">About</a><a href="#menu">Menu</a><a href="#stories">Stories</a><a href="blog/index.html">Blog</a><a href="pages/subscribe.html">Subscribe</a><a href="article/index.html">Article</a><a href="#contact">Contact</a>
+<div aria-label="Social media" class="ov-social">
+<a aria-label="Instagram" href="#" title="Instagram"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle class="dot" cx="17.5" cy="6.5" r="1"></circle></svg></a>
+<a aria-label="Facebook" href="#" title="Facebook"><svg aria-hidden="true" viewbox="0 0 24 24"><path class="fb" d="M14 21v-8h2.7l.4-3H14V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H8v3h2.6v8z"></path></svg></a>
+</div>
+<span class="ov-close-hint">PRESS ESC TO CLOSE</span>
+</div>
+<div class="shade" id="sh"></div>
+<aside aria-hidden="true" aria-label="Your order" class="drawer" id="dr" role="dialog">
+<div class="dh"><h3>Your order</h3><button aria-label="Close cart" id="dx">✕</button></div>
+<div class="db" id="db"></div>
+<div class="df" id="df">
+<div class="tot"><span>Subtotal</span><span id="tt">₹0</span></div>
+<div class="tn">Taxes extra, if applicable.</div>
+<form id="of">
+<div class="ot"><label><input checked="" name="ty" type="radio" value="Dine-in"/><span>Dine-in</span></label><label><input name="ty" type="radio" value="Takeaway"/><span>Takeaway</span></label><label><input name="ty" type="radio" value="Delivery"/><span>Delivery</span></label></div>
+<input autocomplete="name" class="f" name="n" placeholder="Your name" required=""/>
+<input autocomplete="tel" class="f" name="p" placeholder="Phone number" required="" type="tel"/>
+<button class="po" type="submit">Place order</button>
+</form>
+</div>
+</aside>
+<div class="toast" id="ts" role="status"></div>
+<!-- ============ HERO BANNER: swirling photo ============
+ Photos come from the HERO_SOURCES list in the script (bottom of the file). Put your own at images/hero.jpg -->
+<header aria-label="Welcome" class="hero" id="hero">
+<canvas aria-hidden="true" id="gl"></canvas>
+<div class="hero-shade"></div>
+<a class="logo" href="#">Ahaar Chef</a>
+<div class="hero-tag"><em>Pure food, cooked with devotion</em><span>Fresh vegetarian thalis · delivered daily</span><a class="hero-cta" href="#menu">Explore the menu</a></div>
+</header>
+<main>
+<section data-tone="#151515" id="about">
+<h2 class="t">About</h2>
+<div class="sub"><div aria-label="About" id="at" role="tablist"><button aria-selected="true" data-p="a1" role="tab">Philosophy</button><button aria-selected="false" data-p="a2" role="tab">Gallery</button><button aria-selected="false" data-p="a3" role="tab">People</button></div></div>
+<div class="stack">
+<div class="pane words on" id="a1" role="tabpanel">
+<p>Ahaar means nourishment. We believe a meal should feed the body, comfort the mind and honour the person who grows, cooks and eats it.</p>
+<p>Our kitchen is entirely vegetarian. Spices are ground fresh, vegetables are chosen each morning, and every thali is cooked in small batches the way it is made at home.</p>
+<p>Whether you eat with us for a day or subscribe for a season, we want each plate to feel like a quiet celebration.</p>
+</div>
+<div class="pane gal" id="a2" role="tabpanel">
+<div aria-label="Gallery" aria-roledescription="carousel" class="slides" id="slides" role="group">
+<!-- swap each placeholder for <figure class="slide"><img src="your-photo.jpg" alt="..."></figure> -->
+<figure class="slide ph on">The Thali</figure><figure class="slide ph">The Kitchen</figure><figure class="slide ph">Fresh Spices</figure><figure class="slide ph">The Table</figure><figure class="slide ph">Delivery</figure><figure class="slide ph">Festive Plates</figure>
+</div>
+<div class="ctrl"><button id="gp">Prev</button><span aria-live="polite" id="gc">1 / 6</span><button id="gn">Next</button></div>
+</div>
+<div class="pane person" id="a3" role="tabpanel">
+<div class="ph">The Kitchen Team</div>
+<h3>Our Chef</h3>
+<div class="role">Head of the Kitchen</div>
+<p>Trained in the home kitchens of India, our chef believes the best cooking is patient cooking: slow-roasted spices, properly tempered dals and rotis rolled to order.</p>
+<p>The goal is simple. When the lid comes off, you should smell home.</p>
+</div>
+</div>
+</section>
+<section data-tone="#f4efe8" id="stories">
+<h2 class="t">Stories</h2>
+<div class="sg">
+<aside class="latest"><h4>Latest</h4><div id="list"></div></aside>
+<article aria-live="polite" class="sc" id="story"></article>
+</div>
+<div class="ctrl"><button id="sp">Prev</button><button id="sn">Next</button></div>
+</section>
+<section data-tone="#151515" id="menu">
+<h2 class="t">Menu</h2>
+<div class="mx">
+<div class="mx-left">
+<aside class="mx-box mx-days"><h4>Day</h4><div class="mx-list" id="mxDays"></div></aside>
+</div>
+<article aria-live="polite" class="mx-main" id="mxMain"></article>
+<div class="mx-right">
+<aside class="mx-box mx-cats"><h4>Menu</h4><div class="mx-list" id="mxCats"></div></aside>
+<aside class="mx-box mx-plan" id="mxPlan">
+<h4>Meals Plan</h4>
+<p class="mp-sub">Pick a plan for <b id="mpName">Maharaja Thali</b></p>
+<div class="mp-opts" id="mpOpts"></div>
+<div class="mp-tot">
+<div class="mp-row"><span>Per meal</span><b id="mpPer">₹0</b></div>
+<div class="mp-row"><span>Meals</span><b id="mpDays">0</b></div>
+<div class="mp-row mp-save"><span>You save</span><b id="mpSave">₹0</b></div>
+<div class="mp-big"><small>Plan total</small><span id="mpTotal">₹0</span></div>
+<button class="mp-go" id="mpGo" type="button">Subscribe</button>
+</div>
+</aside>
+</div>
+</div>
+<div class="mfoot">Address: Street address, Mumbai<br/>Call / order now: +00 0000 0000<small>Prices in ₹ and subject to taxes. Menu changes daily, Monday to Friday.</small></div>
+</section>
+<section data-tone="#f7f0e3" id="promise" aria-label="Our promise">
+<div class="pr-grid">
+<div><b>100%</b><span>Pure vegetarian</span></div>
+<div><b>Fresh</b><span>Cooked daily in small batches</span></div>
+<div><b>Warm</b><span>Packed hot, delivered same day</span></div>
+<div><b>Flexible</b><span>Skip a meal with notice</span></div>
+</div>
+</section>
+<section data-tone="#f4efe8" id="res">
+<h2 class="t">Reservations</h2>
+<div class="rb">
+<div class="big"><span>+00 0000 0000</span></div>
+<div class="big"><span>Street address</span><span>Mumbai, postal code</span><a href="#">View on map</a></div>
+<div class="big"><span>Opening hours</span><span>Open daily</span><span>11:00am to 10:00pm</span></div>
+<div><a class="btn" href="#">Make a reservation</a></div>
+<div><div class="lab">Private dining</div><div class="big">For enquiries about booking the entire restaurant or the private dining room, please email us at <a href="mailto:hello@example.com">hello@example.com</a></div></div>
+</div>
+</section>
+<section data-tone="#151515" id="contact">
+<h2 class="t">Contact</h2>
+<form class="cc" id="cf">
+<h4>Enquiries</h4>
+<p class="s">For all other enquiries, please fill in the form below.</p>
+<label>Name<input name="n" required=""/></label>
+<label>Email<input name="e" required="" type="email"/></label>
+<label>Contact No<input name="t" type="tel"/></label>
+<label>Message<textarea name="m" required=""></textarea></label>
+<button class="btn" type="submit">Send enquiry</button>
+<p id="ok" role="status"></p>
+</form>
+<nav class="fn"><a href="#about">About</a><a href="#menu">Menu</a><a href="#stories">Stories</a><a href="blog/index.html">Journal</a><a href="pages/subscribe.html">Subscribe</a><a href="#res">Reservations</a><a href="#contact">Contact</a><a href="pages/my-orders.html">My orders</a></nav>
+<p class="fine">Street address · +00 0000 0000 · FSSAI Lic. No. (add yours)</p>
+</section>
+</main>
+<footer class="ft" id="footer">
+<div class="ft-ai">
+<h4>Ask AI About Ahaar Chef</h4>
+<div class="ai-row">
+<a aria-label="ChatGPT" href="https://chatgpt.com/" rel="noopener" target="_blank"><img alt="ChatGPT" height="30" src="https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/openai.svg" width="30"/></a>
+<a aria-label="Claude" href="https://claude.ai/new" rel="noopener" target="_blank"><img alt="Claude" height="30" src="https://cdn.simpleicons.org/claude/C15F3C" width="30"/></a>
+<a aria-label="Perplexity" href="https://www.perplexity.ai/" rel="noopener" target="_blank"><img alt="Perplexity" height="30" src="https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/perplexity.svg" width="30"/></a>
+<a aria-label="Gemini" href="https://gemini.google.com/" rel="noopener" target="_blank">
+<svg height="30" viewbox="0 0 24 24" width="30"><defs><lineargradient gradientunits="userSpaceOnUse" id="gmg" x1="4" x2="20" y1="20" y2="4"><stop offset="0" stop-color="#d4607a"></stop><stop offset=".45" stop-color="#8ab4f8"></stop><stop offset="1" stop-color="#2f7de1"></stop></lineargradient></defs><path d="M12 1.5C12 7.3 16.7 12 22.5 12 16.7 12 12 16.7 12 22.5 12 16.7 7.3 12 1.5 12 7.3 12 12 7.3 12 1.5Z" fill="url(#gmg)"></path></svg>
+</a>
+</div>
+<div class="ft-soc">
+<a aria-label="X" href="#"><svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg></a>
+<a aria-label="Facebook" href="#"><svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"></path></svg></a>
+<a aria-label="Instagram" href="#"><svg fill="none" height="24" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" width="24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.4" cy="6.6" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+<a aria-label="LinkedIn" href="#"><svg height="24" viewbox="0 0 24 24" width="24"><rect fill="currentColor" height="24" rx="4" width="24"></rect><g fill="var(--ftbg)"><rect height="9" width="2.8" x="5" y="9.5"></rect><circle cx="6.4" cy="6.3" r="1.7"></circle><path d="M10.5 9.5h2.6v1.3c.5-.9 1.5-1.5 2.9-1.5 2.4 0 3.1 1.5 3.1 3.7v5.5h-2.7v-4.8c0-1.1-.3-1.9-1.4-1.9-1.2 0-1.9.8-1.9 2v4.7h-2.6z"></path></g></svg></a>
+<a aria-label="YouTube" href="#"><svg height="24" viewbox="0 0 24 24" width="24"><rect fill="currentColor" height="15" rx="4.5" width="22" x="1" y="4.5"></rect><path d="M10 9l5.5 3-5.5 3z" fill="var(--ftbg)"></path></svg></a>
+</div>
+<div class="ft-bot">© 2026 Ahaar Chef. All rights reserved.</div>
+</div>
+</footer>
+<div aria-hidden="true" aria-label="Create account" aria-modal="true" class="ft-modal" id="ftModal" role="dialog">
+<div class="ca-box">
+<button aria-label="Close" class="ca-x" id="ftClose">✕</button>
+<div aria-hidden="true" class="ca-left">
+<span class="ca-logo">AHAAR<small>CHEF</small></span>
+<i class="ca-plate"></i>
+<p class="ca-tag">Taste Pure, Stay Hungry.</p>
+</div>
+<form class="ca-form" id="ftForm">
+<h3>Create Account</h3>
+<div class="ca-row">
+<label class="ca-f"><span>First name</span><input autocomplete="given-name" required=""/></label>
+<label class="ca-f"><span>Last name</span><input autocomplete="family-name" required=""/></label>
+</div>
+<label class="ca-f"><span>Email</span><input autocomplete="email" required="" type="email"/></label>
+<label class="ca-f"><span>Password</span><input autocomplete="new-password" required="" type="password"/></label>
+<button class="ca-btn" type="submit">Create Account</button>
+<p class="ca-have">Already have an account? <a href="#">Login</a>
+<button class="ca-forgot" id="ftOtp" type="button">Forgot password?</button></p>
+<div class="ft-ok" id="ftOk" role="status"></div>
+<div class="ca-or"><span>Or</span></div>
+<div class="ca-soc">
+<a href="#"><svg aria-hidden="true" class="ca-social-icon ca-gmail-icon" focusable="false" viewbox="0 0 24 24"><path d="M3.2 18.5V7.2c0-.8.9-1.2 1.5-.7L12 12l7.3-5.5c.6-.5 1.5-.1 1.5.7v11.3" fill="none" stroke="#EA4335" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path><path d="M3.2 9.2v9.3" stroke="#4285F4" stroke-linecap="round" stroke-width="2.4"></path><path d="M20.8 9.2v9.3" stroke="#34A853" stroke-linecap="round" stroke-width="2.4"></path><path d="M3.2 18.5h17.6" stroke="#FBBC05" stroke-linecap="round" stroke-width="2.1"></path></svg> Continue with email</a>
+<a href="#"><svg aria-hidden="true" class="ca-social-icon ca-google-icon" viewbox="0 0 48 48"><path d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-2 4.6-4.2 6v5h6.8c4-3.7 6-8.8 6-14.7z" fill="#4285F4"></path><path d="M24 44c5.5 0 10.1-1.8 13.5-4.8l-6.8-5c-1.9 1.3-4.2 2-6.7 2-5.2 0-9.6-3.5-11.2-8.2H5.8v5.2C9.2 39.7 16 44 24 44z" fill="#34A853"></path><path d="M12.8 28c-.4-1.2-.7-2.6-.7-4s.2-2.8.7-4v-5.2H5.8C4.4 17.6 3.5 20.7 3.5 24s.9 6.4 2.3 9.2l7-5.2z" fill="#FBBC05"></path><path d="M24 11.8c3 0 5.7 1 7.8 3.1l5.8-5.8C34.1 5.8 29.5 4 24 4 16 4 9.2 8.3 5.8 14.8l7 5.2c1.6-4.7 6-8.2 11.2-8.2z" fill="#EA4335"></path></svg> Continue with Google</a>
+</div>
+</form>
+</div>
+</div>
+
+
+
+
+
+
+
+<script defer="True" src="js/script.js"></script></body>
+</html>

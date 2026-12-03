@@ -1,0 +1,18 @@
+Options -MultiViews
+RewriteEngine On
+
+# Serve actual files and directories normally.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Clean URLs are served by the physical /blog/ and /article/ folders.
+# Keep rewrite fallbacks for hosts that do not serve those folders directly.
+RewriteRule ^blog/?$ blog/index.html [L,NC]
+RewriteRule ^article/?$ article/index.html [L,NC]
+RewriteRule ^thali-menu/?$ pages/thali-menu-code.html [L,NC]
+RewriteRule ^my-orders/?$ pages/my-orders.html [L,NC]
+RewriteRule ^admin/?$ pages/admin.html [L,NC]
+RewriteRule ^swirl-hero/?$ pages/swirl-hero.html [L,NC]
+
+RewriteRule ^subscribe/?$ pages/subscribe.html [L]

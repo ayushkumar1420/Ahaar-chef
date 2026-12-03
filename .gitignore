@@ -1,0 +1,9 @@
+# Node dependencies and runtime files
+node_modules/
+**/node_modules/
+.env
+**/.env
+*.log
+npm-debug.log*
+.DS_Store
+.vscode/

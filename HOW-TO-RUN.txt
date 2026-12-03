@@ -1,0 +1,55 @@
+AHAAR CHEF - HOW TO RUN (Windows)
+
+ONE-TIME: install Node.js LTS from https://nodejs.org (click the big green LTS button, keep all defaults), then restart PowerShell.
+
+START (easiest)
+  Double-click  start.bat
+  The first run installs what it needs (about a minute), then opens your browser at http://localhost:4000
+
+START (from PowerShell)
+  cd path\to\AhaarChef
+  .\start.ps1
+  If Windows says "running scripts is disabled", run this instead:
+  powershell -ExecutionPolicy Bypass -File .\start.ps1
+
+STOP: click the PowerShell window and press Ctrl+C.
+
+WHAT YOU GET (one address, nothing else to start)
+  Website ........ http://localhost:4000
+  Admin desk ..... http://localhost:4000/pages/admin.html
+                   log in with phone 9999999999 (ADMIN_PHONE in backend\ahaar-chef-backend\.env)
+  My orders ...... http://localhost:4000/pages/my-orders.html
+  Login OTP: while testing, the OTP code is printed in the PowerShell window (no SMS needed).
+  Payments are mock payments until you add Razorpay keys.
+
+THE MANUAL WAY (if you prefer typing)
+  cd backend\ahaar-chef-backend
+  npm.cmd install
+  Copy-Item .env.example .env
+  npm.cmd start
+  (npm.cmd instead of npm avoids the PowerShell "scripts are disabled" error)
+
+CHECK IT WORKS:  npm.cmd test   -> "All 33 checks passed"
+
+IF "npm install" FAILS
+  Install the current LTS Node.js (22 or newer), 64-bit. The database is built into Node, so no Visual Studio or build tools are needed.
+
+IF "port 4000 is already in use"
+  An older copy is still running. Close its window (or press Ctrl+C in it) and start again. To use another port, change PORT=4000 in backend\ahaar-chef-backend\.env.
+
+Your data (customers, orders, plans) is stored in your user folder: C:\Users\<you>\AhaarChef-data\ahaar.db. Delete that file to start fresh.
+
+GOING LIVE LATER: set NODE_ENV=production, a long JWT_SECRET, ADMIN_PHONE, Razorpay keys, an SMS sender and CORS_ORIGIN in the backend .env (see backend\ahaar-chef-backend\README.md). If the website and API are on different addresses, set window.AC_API_URL at the top of frontend\js\script.js.
+
+------------------------------------------------------------
+PREMIUM THEME (added 1 Dec 2026)
+- Look: royal maroon, antique gold, ivory and charcoal. Two fonts only: Cormorant Garamond (headings, prices) and Jost (text). The fonts are inside frontend/assets/fonts, so the site works offline.
+- All theme rules sit in one block at the very end of frontend/css/style.css (search "PREMIUM THEME LAYER"). Change the colours at the top of that block (--pm-maroon, --pm-gold, --pm-ivory ...).
+- Section background colours while scrolling: the BG line in frontend/js/script.js.
+- STILL TO DO BY YOU (these are placeholders on purpose, they need your real details):
+  1) Real food photos: frontend/images/hero.jpg and frontend/images/menu/<thali-name>.jpg (the page picks them up by itself)
+  2) Phone, street address, opening hours, email, FSSAI licence number (search for "+00 0000 0000", "Street address", "example.com", "FSSAI")
+  3) Social media links in the footer and the menu overlay (they point to "#")
+  4) The "Award 2025" badge: delete it from index.html (class="badge") if it is not real
+- The "Create account" popup now opens once per visit, 30 seconds after arrival.
+- Round 6: sections now use navy, emerald, plum, charcoal and ivory with gold accents; the hero swirl is untinted; the logo uses the original Federo font.

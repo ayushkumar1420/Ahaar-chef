@@ -1,0 +1,38 @@
+Ahaar Chef website + backend
+1. Start the backend (folder ahaar-chef-backend): npm start   (runs on http://localhost:4000)
+2. Open index.html in the browser (double click, or VS Code "Live Server").
+3. Add a thali or a meal plan to the cart, open the cart, choose "Delivery", press Place order.
+   Dine-in and Takeaway work as before.
+When you publish the site, change window.AC_API_URL near the end of index.html to your hosted backend address.
+
+Kitchen desk (admin): open admin.html, log in with the ADMIN_PHONE number from the backend .env file.
+  - Today's kitchen: what to cook, delivery list by area, cash to collect, status buttons (preparing, packed, out for delivery, delivered)
+  - Daily menu: tick the dishes cooked on a date and meal
+Do not link admin.html from the public pages.
+
+Customer page: my-orders.html (also linked from the site menu as "My orders")
+  - wallet balance and top-up
+  - meal plans: skip a day (needs notice, see SKIP_CUTOFF_HOURS in the backend .env), add or remove extras for a day
+  - orders: cancel before the cutoff, pay for unpaid orders
+Extras: customers pick them per meal in the Delivery checkout window. Edit the extras list and prices in admin.html > Extras.
+
+Design: the delivery checkout is now a side drawer that looks like the website cart. my-orders.html and admin.html use the same fonts (Federo, Playfair Display, Belleza, Syne) and colours as the website.
+Plan view (my-orders.html): meals bought, received, skipped, still to come, every day with its status, and the last time to skip each day.
+
+Skipping meals (plan customers) - how it works
+  - Customer: my-orders.html > My meal plans > "Skip this day". The skipped meal is added to the end of the plan, so the plan simply continues from the next day.
+  - Free allowance: 2 skips a week (Monday to Sunday) and 5 a month. The page shows how many are used and warns before a charged skip.
+  - Over the allowance the skip still works, but the fee (SKIP_EXTRA_FEE, default 50) is taken from the customer's wallet. If the wallet is too low the customer is asked to add money first.
+  - Owner: admin.html > "Skipped meals": every skip with customer, phone, plan, area, the day skipped, when they told us, skip number this week/month, fee status.
+    "Only over the free limit" filters the ones to look at; "Waive fee" gives the fee back; "Charge fee" is for over-limit skips that have no fee yet.
+  - Change the numbers in the backend .env: SKIP_FREE_PER_WEEK, SKIP_FREE_PER_MONTH, SKIP_EXTRA_FEE.
+
+Plan calendar (customer) - my-orders.html > My meal plans
+  - Each plan shows a month calendar. Days marked "meal" can be skipped: tap one or many, then press "Skip N days". The plan continues from the next day; every skipped meal is added to the end.
+  - "Away for a few days?" - choose from and to dates and press "Select these days" to pick them all at once, then skip.
+  - Before skipping, the page shows how many days are free and how much the extra ones cost (the same counting as the server). The old day-by-day list is still there under the "Day list" tab.
+
+Customers, orders and refunds (owner) - admin.html
+  - "Customers": search by phone or name, open a customer to see wallet, plans, orders, addresses and the activity log. From there: add or take off wallet money, cancel a plan, cancel an order.
+  - "Orders": every order by delivery day with filters (status, payment, phone, name or #number). "Cancel & refund" asks for a reason and whether to refund the customer's wallet.
+  - Every cancel, refund and wallet change is kept in an activity log with the reason and who did it.
