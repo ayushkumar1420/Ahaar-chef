@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/thali-menu", "destination": "/pages/thali-menu-code.html" },
+    { "source": "/my-orders", "destination": "/pages/my-orders.html" },
+    { "source": "/admin", "destination": "/pages/admin.html" },
+    { "source": "/swirl-hero", "destination": "/pages/swirl-hero.html" },
+    { "source": "/subscribe", "destination": "/pages/subscribe.html" },
+    { "source": "/blog", "destination": "/blog/index.html" },
+    { "source": "/article", "destination": "/article/index.html" }
+  ]
+}
